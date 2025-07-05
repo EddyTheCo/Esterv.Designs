@@ -16,7 +16,7 @@ jobs:
     uses: EddyTheCo/Common/.github/workflows/build-test-install.yml@v0.5.0
     with:
       os: ${{ matrix.os }}
-      qtVersion: '6.8.1'
+      qtVersion: '6.10'
       qtModules: 'qtshadertools' 
   
   release:
